@@ -1,0 +1,5 @@
+scikit-learn>=1.5
+xgboost
+shap
+numpy
+matplotlib
