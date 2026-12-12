@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.env
+.env.*
+*.png
+*.xlsx
+*.csv
+dur.txt
+y.txt
+company-ticker.txt
+sectors.txt
